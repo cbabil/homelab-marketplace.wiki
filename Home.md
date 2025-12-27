@@ -1,29 +1,41 @@
 # Homelab Marketplace
 
-Welcome to the Homelab Marketplace wiki! This is the documentation for our curated collection of self-hosted applications.
+Curated Docker app definitions for self-hosted infrastructure.
 
-## Getting Started
+## Quick Links
 
-Browse applications by category or check out our featured apps below.
+- [App Categories](App-Categories) - Browse all apps
+- [App Definition](App-Definition) - YAML format reference
+- [Repository Structure](Repository-Structure) - How the repo is organized
+- [Contributing Guide](https://github.com/cbabil/homelab-marketplace/blob/master/CONTRIBUTING.md)
 
 ## Featured Apps
 
 | App | Category | Description |
 |-----|----------|-------------|
-| [Jellyfin](https://github.com/cbabil/homelab-marketplace/tree/master/apps/media/jellyfin) | Media | Free media server for movies, TV, and music |
-| [Pi-hole](Pi-hole) | Networking | Network-wide ad blocking via DNS |
-| [n8n](n8n) | Automation | Workflow automation for connecting apps |
-| [Portainer](Portainer) | Utility | Container management UI for Docker |
+| [Pi-hole](Pi-hole) | Networking | Network-wide ad blocking |
+| [Grafana](https://github.com/cbabil/homelab-marketplace/tree/master/apps/monitoring/grafana) | Monitoring | Metrics visualization |
+| [Portainer](Portainer) | Utility | Docker management UI |
+| [n8n](n8n) | Automation | Workflow automation |
 
-## Browse by Category
+## Getting Started
 
-See [App Categories](App-Categories) for a complete list of all categories and applications.
+### Install an app
 
-## Contributing
+```bash
+homelab install pihole
+```
 
-Want to add an application? Check out our [Contributing Guide](https://github.com/cbabil/homelab-marketplace/blob/master/CONTRIBUTING.md).
+### Add a new app
+
+```bash
+./scripts/create-app.sh <category> <app-id>
+```
+
+See [App Definition](App-Definition) for the YAML format.
 
 ## Resources
 
 - [GitHub Repository](https://github.com/cbabil/homelab-marketplace)
-- [App Categories](App-Categories)
+- [Security Policy](https://github.com/cbabil/homelab-marketplace/blob/master/SECURITY.md)
+- [Releases](https://github.com/cbabil/homelab-marketplace/releases)

@@ -1,6 +1,8 @@
 # Homelab Marketplace
 
-Curated Docker app definitions for self-hosted infrastructure.
+Custom Docker app definitions for Homelab infrastructure.
+
+> **Note:** This marketplace contains only custom apps not available in the [CasaOS App Store](https://github.com/IceWhaleTech/CasaOS-AppStore). For common self-hosted applications, use CasaOS directly.
 
 ## Quick Links
 
@@ -9,21 +11,18 @@ Curated Docker app definitions for self-hosted infrastructure.
 - [Repository Structure](Repository-Structure) - How the repo is organized
 - [Contributing Guide](https://github.com/cbabil/homelab-marketplace/blob/master/CONTRIBUTING.md)
 
-## Featured Apps
+## Apps
 
 | App | Category | Description |
 |-----|----------|-------------|
-| [Pi-hole](Pi-hole) | Networking | Network-wide ad blocking |
-| [Grafana](https://github.com/cbabil/homelab-marketplace/tree/master/apps/monitoring/grafana) | Monitoring | Metrics visualization |
-| [Portainer](Portainer) | Utility | Docker management UI |
-| [n8n](n8n) | Automation | Workflow automation |
+| [Homelab Agent](Homelab-Agent) | Utility | Agent for remote server management and monitoring |
 
 ## Getting Started
 
 ### Install an app
 
 ```bash
-homelab install pihole
+homelab install homelab-agent
 ```
 
 ### Add a new app

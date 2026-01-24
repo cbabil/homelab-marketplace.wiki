@@ -5,13 +5,8 @@
 ```
 homelab-marketplace/
 ├── apps/                      # App definitions
-│   ├── automation/
-│   ├── media/
-│   ├── monitoring/
-│   ├── networking/
-│   ├── security/
-│   ├── storage/
-│   └── utility/
+│   └── utility/               # Custom utility apps
+│       └── homelab-agent/
 ├── schemas/                   # Validation schemas
 │   └── app.schema.json
 ├── scripts/                   # Helper scripts
@@ -26,12 +21,16 @@ homelab-marketplace/
 └── README.md
 ```
 
+## About This Marketplace
+
+This marketplace contains **only custom apps** not available in the [CasaOS App Store](https://github.com/IceWhaleTech/CasaOS-AppStore). For common self-hosted applications (Jellyfin, Nextcloud, Pi-hole, Portainer, Grafana, etc.), use CasaOS directly.
+
 ## App Directory
 
 Each app lives in `apps/<category>/<app-id>/`:
 
 ```
-apps/media/jellyfin/
+apps/utility/homelab-agent/
 └── app.yaml                   # App definition
 ```
 
@@ -41,13 +40,9 @@ The `app.yaml` filename and parent directory name must match the `id` field.
 
 | Category | Description |
 |----------|-------------|
-| `automation` | Workflow and task automation |
-| `media` | Streaming and media servers |
-| `monitoring` | Metrics, logs, and alerting |
-| `networking` | DNS, proxies, VPNs |
-| `security` | Authentication and access control |
-| `storage` | File storage and sync |
-| `utility` | Dashboards and management tools |
+| `utility` | Custom management and infrastructure tools |
+
+Additional categories can be added as needed for new custom apps.
 
 ## Key Files
 
